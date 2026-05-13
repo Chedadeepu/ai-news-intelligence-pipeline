@@ -1,6 +1,6 @@
 # AI-Powered News Intelligence Pipeline
 
-**Author:** Saiteja Chedadeepu | [GitHub](https://github.com/Chedadeepu) | [LinkedIn](https://linkedin.com/in/saitejachedadeepu)
+**Author:** Saiteja Chedadeepu | [GitHub](https://github.com/Chedadeepu)
 
 An end-to-end data engineering pipeline that fetches news articles, enriches them with LLM-powered sentiment analysis and named entity extraction, stores results in SQLite/PostgreSQL, and generates a live analytics dashboard.
 
@@ -57,7 +57,7 @@ NewsAPI (or Mock)          OpenAI GPT-4o-mini (or Mock)
 
 ```
 ai-news-intelligence-pipeline/
-├── pipeline.py                   ← Main entry point (run this)
+├── pipeline.py                   ← Main entry point 
 ├── requirements.txt
 ├── README.md
 ├── .env.example                  ← Copy to .env and add your keys
@@ -73,8 +73,6 @@ ai-news-intelligence-pipeline/
 └── outputs/
     ├── charts/                   ← 8 PNG charts (auto-generated)
     ├── dashboard.html            ← Interactive Plotly dashboard
-    ├── news_pipeline.db          ← SQLite database
-    └── pipeline.log              ← Run log
 ```
 
 ---
